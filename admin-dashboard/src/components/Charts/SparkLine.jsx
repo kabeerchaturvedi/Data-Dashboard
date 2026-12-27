@@ -34,8 +34,6 @@ export default class SparkLine extends React.PureComponent {
     const { id, type, height, width, data, currentColor, color } = this.props;
 
     return (
-      <>
-      <p>Hello there</p>
       <SparklineComponent
         id={id}
         height={height}
@@ -57,7 +55,6 @@ export default class SparkLine extends React.PureComponent {
       >
         <Inject services={[SparklineTooltip]} />
       </SparklineComponent>
-      </>
     );
   }
 }
